@@ -22,7 +22,7 @@ public class Storico {
     private Ordine ordine;
 
     @ManyToOne
-    @JoinColumn(name = "fk_prodotto", referencedColumnName = "id_prodotto",
+    @JoinColumn(name = "fk_prodotto", referencedColumnName = "id_prodotti",
             foreignKey = @ForeignKey(name = "FK_Storico_Prodotto"))
     private Prodotto prodotto;
 
